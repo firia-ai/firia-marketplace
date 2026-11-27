@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "host": "https://marketing-mcp.firia.ai/mcp",
+  "member": [
+    "list_brands",
+    "get_brand",
+    "list_posts",
+    "list_feedback",
+    "get_performance",
+    "get_trending_terms",
+    "add_media",
+    "create_draft",
+    "update_draft",
+    "cancel_draft",
+    "record_feedback",
+    "propose_dm_flow"
+  ],
+  "operator": [
+    "create_experiment",
+    "decide_experiment"
+  ],
+  "staff": [
+    "health",
+    "set_brand_controls"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "firia-studio",
+  "version": "0.1.0",
+  "description": "Hooks and Firia's marketing connector for a Firia studio folder. The skills live in the studio folder.",
+  "author": { "name": "Firia" },
+  "keywords": ["instagram", "facebook", "tiktok", "marketing", "studio"]
+}

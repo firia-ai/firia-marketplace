@@ -1,0 +1,6 @@
+{ "hooks": {
+  "SessionStart": [{ "hooks": [{ "type": "command", "timeout": 60, "statusMessage": "Reading studio status",
+    "command": "[ -x \"${CLAUDE_PROJECT_DIR}/bin/py\" ] && \"${CLAUDE_PROJECT_DIR}/bin/py\" \"${CLAUDE_PROJECT_DIR}/.claude/skills/firia-studio-status/scripts/status.py\" --brief || true" }] }],
+  "PreCompact": [{ "hooks": [{ "type": "command", "timeout": 60, "statusMessage": "Writing STATUS.md handoff",
+    "command": "[ -x \"${CLAUDE_PROJECT_DIR}/bin/py\" ] && \"${CLAUDE_PROJECT_DIR}/bin/py\" \"${CLAUDE_PROJECT_DIR}/.claude/skills/firia-studio-status/scripts/handoff.py\" || true" }] }]
+} }

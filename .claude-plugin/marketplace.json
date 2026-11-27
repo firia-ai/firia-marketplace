@@ -1,0 +1,11 @@
+{
+  "name": "firia",
+  "owner": { "name": "Firia" },
+  "plugins": [
+    {
+      "name": "firia-studio",
+      "source": "./plugins/firia-studio",
+      "description": "Hooks and Firia's connector for a Firia studio folder: session status at start, a handoff before compaction, and the marketing connector (marketing-mcp.firia.ai)."
+    }
+  ]
+}
