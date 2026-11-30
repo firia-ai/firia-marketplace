@@ -33,7 +33,7 @@ test("the hooks run only inside a studio folder and never fail the session", () 
   }
 });
 
-test("the lock names the 16 tools and the connector host", () => {
+test("the lock names the 17 tools and the connector host", () => {
   assert.equal(lock.host, "https://marketing-mcp.firia.ai/mcp");
-  assert.equal(lock.member.length + lock.operator.length + lock.staff.length, 16);
+  assert.equal(lock.member.length + lock.operator.length + lock.staff.length, 17);
 });
