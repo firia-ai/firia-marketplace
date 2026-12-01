@@ -21,6 +21,7 @@
   ],
   "staff": [
     "health",
-    "set_brand_controls"
+    "set_brand_controls",
+    "forget_feedback"
   ]
 }
