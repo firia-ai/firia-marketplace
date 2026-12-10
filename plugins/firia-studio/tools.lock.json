@@ -12,6 +12,7 @@
     "create_draft",
     "update_draft",
     "cancel_draft",
+    "set_post_adapters",
     "record_feedback",
     "propose_dm_flow",
     "publish_review_round",
