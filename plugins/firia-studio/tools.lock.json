@@ -8,6 +8,7 @@
     "list_feedback",
     "get_performance",
     "get_trending_terms",
+    "get_trending_sounds",
     "add_media",
     "create_draft",
     "update_draft",
