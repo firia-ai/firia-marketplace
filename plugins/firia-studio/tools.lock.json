@@ -10,8 +10,6 @@
     "get_trending_terms",
     "get_trending_sounds",
     "get_competitor_posts",
-    "add_media",
-    "create_draft",
     "update_draft",
     "cancel_draft",
     "set_post_adapters",
