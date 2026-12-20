@@ -16,7 +16,8 @@
     "record_feedback",
     "propose_dm_flow",
     "publish_review_round",
-    "export_review_round"
+    "export_review_round",
+    "media_get"
   ],
   "operator": [
     "create_experiment",
